@@ -2,6 +2,6 @@
 
 * [Inicio](https://github.com/ElReino/rivals/wiki)
 
-## Capitales Introducción
+## Capitales
 
-* [Capitales Introducción](https://github.com/ElReino/rivals/wiki/Introducci%C3%B3n)
+* [Introducción](https://github.com/ElReino/rivals/wiki/Introducci%C3%B3n)
