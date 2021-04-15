@@ -2,6 +2,6 @@
 
 * [Inicio](https://github.com/ElReino/rivals/wiki)
 
-## Importante
+## Capitales
 
 * [Capitales](https://github.com/ElReino/rivals/wiki/Capitales)
