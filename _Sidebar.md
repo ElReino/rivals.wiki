@@ -5,6 +5,7 @@
 ## Capitales
 
 * [Introducción](https://github.com/ElReino/rivals/wiki/Introducci%C3%B3n)
+* [Comercios de capitales](https://github.com/ElReino/rivals/wiki/Comercios-capitales)
 
 ## Chat
 
