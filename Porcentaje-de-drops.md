@@ -62,6 +62,7 @@ Todo lo que se presente en la lista a continuación está preparado para que sea
 **Aldeano Zombie**| Hostil | `12`
 **Ocelote**| Pasivo| `12`
 **Raveger**| Hostil | `12`
-**Raveger**| Hostil | `12`
-**Raveger**| Hostil | `12`
-**Raveger**| Hostil | `12`
+**Skeleton Horseman**| Hostil | `20`
+**Spider Jockey**| Hostil | `20`
+**Skeleton Horse**| Hostil | `20`
+**Chiken Jockey**| Hostil | `20`
