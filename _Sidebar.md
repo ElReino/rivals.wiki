@@ -6,6 +6,7 @@
 
 * [Introducción](https://github.com/ElReino/rivals/wiki/Introducci%C3%B3n)
 * [Comercios de capitales](https://github.com/ElReino/rivals/wiki/Comercios-capitales)
+* [Plata & Oro myrk](https://github.com/ElReino/rivals/wiki/Plata-&-Oro-myrk)
 
 ## Chat
 
