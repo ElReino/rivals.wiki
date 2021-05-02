@@ -1,1 +1,1 @@
-Copyright © ElReino 2021
+<center>Copyright © ElReino 2021</center>
