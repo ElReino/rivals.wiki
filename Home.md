@@ -1,4 +1,4 @@
-## ElReino Rivals - Introducción
+![](https://imgur.com/J7EZXvW.png)
 
 ***
 
