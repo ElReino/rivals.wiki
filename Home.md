@@ -1,4 +1,4 @@
-## ElReino Rivals
+## ElReino Rivals - Introducción
 
 ***
 
