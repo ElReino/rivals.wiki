@@ -9,3 +9,4 @@
 ## Chat
 
 * [Proximidad](https://github.com/ElReino/rivals/wiki/Proximidad)
+* [Global](https://github.com/ElReino/rivals/wiki/Global)
