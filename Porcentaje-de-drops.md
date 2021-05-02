@@ -14,32 +14,45 @@ Todo lo que se presente en la lista a continuación está preparado para que sea
 **Pollo**| Pasivo | `3`
 **Cerdo**| Pasivo | `3`
 **Magma Cube**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
-**Zombie**| Hostil | `3`
+**Aldeano**| Pasivo | `3`
+**Gato**| Pasivo| `3`
+**Zombie Pigman**| Hostil | `3`
+**Whiter Skeleton**| Hostil | `3`
+**Loro**| Pasivo | `3`
+**Pez**| Pasivo | `3`
+**Araña**| Hostil | `5`
+**Salmón**| Pasivo | `5`
+**Calamar**| Pasivo | `5`
+**Pez tropical**| Pasivo | `5`
+**Pillager**| Hostil | `5`
+**Husk**| Hostil | `5`
+**Araña de cueva**| Hostil | `5`
+**Esqueleto**| Hostil | `5`
+**Caballo**| Pasivo | `5`
+**Llama**| Pasivo | `5`
+**Blaze**| Hostil | `5`
+**Ghast**| Hostil | `5`
+**Tortuga**| Pasivo | `5`
+**Panda**| Pasivo | `5`
+**Vex**| Hostil | `5`
+**Guardian**| Hostil | `3`
+**Witch**| Hostil | `3`
+**Burro**| Pasivo | `3`
+**Oso polar**| Pasivo | `5`
+**Abeja**| Pasivo | `5`
+**Vaca seta**| Pasivo | `5`
+**Silvervish**| Hostil | `5`
+**Shulker**| Hostil | `5`
+**Piglin**| Hostil | `5`
+**Iron Golem**| Pasivo/Hostil | `8`
+**Conejo**| Pasivo | `8`
+**Phantom**| Hostil | `8`
+**Phantom**| Hostil | `8`
+**Phantom**| Hostil | `8`
+**Phantom**| Hostil | `8`
+**Phantom**| Hostil | `8`
+**Phantom**| Hostil | `8`
+**Phantom**| Hostil | `8`
+**Phantom**| Hostil | `8`
+**Phantom**| Hostil | `8`
+**Phantom**| Hostil | `8`
