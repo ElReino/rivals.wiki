@@ -1,1 +1,1 @@
-<center>Copyright © ElReino 2021</center>
+<div align="center">Copyright © ElReino 2021</div>
