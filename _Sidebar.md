@@ -10,3 +10,8 @@
 
 * [Proximidad](https://github.com/ElReino/rivals/wiki/Proximidad)
 * [Global](https://github.com/ElReino/rivals/wiki/Global)
+
+## Mobs
+
+* [Porcentaje de drops](https://github.com/ElReino/rivals/wiki/Porcentaje-de-drops)
+* [Orcos](https://github.com/ElReino/rivals/wiki/orcos)
