@@ -47,12 +47,21 @@ Todo lo que se presente en la lista a continuación está preparado para que sea
 **Iron Golem**| Pasivo/Hostil | `8`
 **Conejo**| Pasivo | `8`
 **Phantom**| Hostil | `8`
-**Phantom**| Hostil | `8`
-**Phantom**| Hostil | `8`
-**Phantom**| Hostil | `8`
-**Phantom**| Hostil | `8`
-**Phantom**| Hostil | `8`
-**Phantom**| Hostil | `8`
-**Phantom**| Hostil | `8`
-**Phantom**| Hostil | `8`
-**Phantom**| Hostil | `8`
+**Ahogado**| Hostil | `8`
+**Lobo**| Pasivo/Hostil | `8`
+**Zorro**| Pasivo | `8`
+**Vindicator**| Hostil | `8`
+**Stray**| Hostil | `8`
+**Evoker**| Hostil | `8`
+**Delfin**| Pasivo | `8`
+**Mula**| Hostil | `10`
+**Elder Guardian**| Hostil | `12`
+**Endermite**| Hostil | `12`
+**Wandering Trader**| Hostil | `12`
+**Pez globo**| Pasivo/Hostil | `12`
+**Aldeano Zombie**| Hostil | `12`
+**Ocelote**| Pasivo| `12`
+**Raveger**| Hostil | `12`
+**Raveger**| Hostil | `12`
+**Raveger**| Hostil | `12`
+**Raveger**| Hostil | `12`
